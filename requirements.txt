@@ -1,0 +1,9 @@
+
+#
+# Install: pip install -r requirements.txt
+
+# Core — AI API client (Groq uses the OpenAI-compatible SDK)
+openai>=1.12.0
+
+# Environment — loads GROQ_API_KEY from .env file when running locally
+python-dotenv>=1.0.0
