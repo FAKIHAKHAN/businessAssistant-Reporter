@@ -35,10 +35,7 @@ assistant.write_email(
     research_topic="market trends 2026"
 )
 
-
-==============================
 REPORT GENERATOR EXAMPLE
-==============================
 
 assistant.generate_report(
     report_type="sales",
@@ -50,10 +47,7 @@ assistant.generate_report(
     period="Q1 2026"
 )
 
-
-==============================
 MEETING SUMMARY EXAMPLE
-==============================
 
 assistant.summarize_meeting(
     notes="Q2 campaign approved. Budget $50k. Launch in June.",
@@ -62,19 +56,15 @@ assistant.summarize_meeting(
 )
 
 
-==============================
 DATA ANALYSIS EXAMPLE
-==============================
 
 assistant.analyze_business_data(
     query="Analyze monthly growth trend",
     data=[50000, 55000, 60000, 65000, 70000]
 )
 
-
-==============================
 CLIENT COMMUNICATION EXAMPLE
-==============================
+
 
 assistant.draft_client_communication(
     comm_type="proposal",
